@@ -1,0 +1,94 @@
+{
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "style": {
+        "navigationBarTitleText": "交我选 · 校园生活指南",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f4f0e6"
+      }
+    },
+    {
+      "path": "pages/shop/detail",
+      "style": {
+        "navigationBarTitleText": "校园点单 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "disableScroll": true,
+        "backgroundColor": "#f4f0e6"
+      }
+    },
+    {
+      "path": "pages/my/index",
+      "style": {
+        "navigationBarTitleText": "我的 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f4f0e6"
+      }
+    },
+    {
+      "path": "pages/account/history",
+      "style": {
+        "navigationBarTitleText": "我的订单 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f5f5f7"
+      }
+    },
+    {
+      "path": "pages/account/order",
+      "style": {
+        "navigationBarTitleText": "订单详情 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f5f5f7"
+      }
+    },
+    {
+      "path": "pages/account/review",
+      "style": {
+        "navigationBarTitleText": "写评价 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f5f5f7"
+      }
+    },
+    {
+      "path": "pages/account/favorites",
+      "style": {
+        "navigationBarTitleText": "收藏与点赞 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f5f5f7"
+      }
+    },
+    {
+      "path": "pages/account/settings",
+      "style": {
+        "navigationBarTitleText": "设置 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f5f5f7"
+      }
+    },
+    {
+      "path": "pages/account/benefits",
+      "style": {
+        "navigationBarTitleText": "卡券与发票 · 交我选",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false,
+        "backgroundColor": "#f5f5f7"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationStyle": "custom",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "交我选",
+    "navigationBarBackgroundColor": "#f4f0e6",
+    "backgroundColor": "#f4f0e6",
+    "backgroundTextStyle": "dark"
+  }
+}

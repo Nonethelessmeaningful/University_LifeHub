@@ -1,0 +1,28 @@
+{
+  "name": "交我选",
+  "appid": "",
+  "description": "交大生活汇 · 校园生活一体化服务平台 MVP（前端先行，演示数据）",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": false
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "title": "交我选 · 把校园，吃明白。",
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    }
+  },
+  "uniStatistics": {
+    "enable": false
+  },
+  "vueVersion": "3"
+}

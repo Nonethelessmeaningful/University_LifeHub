@@ -1,0 +1,2220 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "dataNature": "mock",
+    "updatedAt": "2026-12-22",
+    "disclaimer": "本文件仅用于产品 MVP 演示。商户、评分、销量、价格、折扣与库存均为模拟数据，不代表学校或商户的官方信息，也不构成真实交易。",
+    "priceUnit": "CNY_CENT",
+    "coordinateNotice": "经纬度为校园地标的近似演示坐标，仅用于计算直线距离与步行时间估算，不代表真实导航或实时定位。"
+  },
+  "campuses": [
+    {
+      "id": "minhang",
+      "shortName": "闵行",
+      "name": "闵行校区",
+      "englishName": "MINHANG CAMPUS",
+      "address": "上海市闵行区东川路 800 号",
+      "defaultAreaId": "mh-dahuo"
+    },
+    {
+      "id": "xuhui",
+      "shortName": "徐汇",
+      "name": "徐汇校区",
+      "englishName": "XUHUI CAMPUS",
+      "address": "上海市徐汇区华山路 1954 号",
+      "defaultAreaId": "xh-baoguang"
+    }
+  ],
+  "areas": [
+    {
+      "id": "mh-dahuo",
+      "campusId": "minhang",
+      "name": "闵行校区-大活",
+      "shortName": "大活",
+      "description": "学生活动中心",
+      "longitude": 121.4378,
+      "latitude": 31.0248
+    },
+    {
+      "id": "mh-baotu",
+      "campusId": "minhang",
+      "name": "闵行校区-包玉刚图书馆",
+      "shortName": "包玉刚图书馆",
+      "description": "思源湖畔的安静自习地标",
+      "longitude": 121.433,
+      "latitude": 31.028
+    },
+    {
+      "id": "mh-yulan",
+      "campusId": "minhang",
+      "name": "闵行校区-玉兰苑",
+      "shortName": "玉兰苑",
+      "description": "校园中心的综合生活商圈",
+      "longitude": 121.4363,
+      "latitude": 31.0257
+    },
+    {
+      "id": "mh-yican",
+      "campusId": "minhang",
+      "name": "闵行校区-第一餐饮大楼",
+      "shortName": "一餐",
+      "description": "西区食堂，下课顺路吃饭",
+      "longitude": 121.4347,
+      "latitude": 31.0281
+    },
+    {
+      "id": "mh-hale",
+      "campusId": "minhang",
+      "name": "闵行校区-哈乐餐厅",
+      "shortName": "哈乐餐厅",
+      "description": "西一区宿舍群旁的社区食堂",
+      "longitude": 121.4303,
+      "latitude": 31.0271
+    },
+    {
+      "id": "mh-er-can",
+      "campusId": "minhang",
+      "name": "闵行校区-第二餐饮大楼",
+      "shortName": "二餐",
+      "description": "东区食堂，选择丰富",
+      "longitude": 121.443,
+      "latitude": 31.0263
+    },
+    {
+      "id": "mh-dongshang",
+      "campusId": "minhang",
+      "name": "闵行校区-东上院",
+      "shortName": "东上院",
+      "description": "东区教学楼",
+      "longitude": 121.4406,
+      "latitude": 31.0276
+    },
+    {
+      "id": "xh-baoguang",
+      "campusId": "xuhui",
+      "name": "徐汇校区-包兆龙图书馆",
+      "shortName": "包兆龙图书馆",
+      "description": "徐汇校区的学习地标",
+      "longitude": 121.4329,
+      "latitude": 31.2017
+    },
+    {
+      "id": "xh-dier",
+      "campusId": "xuhui",
+      "name": "徐汇校区-第二食堂",
+      "shortName": "第二食堂",
+      "description": "徐汇校区人气食堂",
+      "longitude": 121.4346,
+      "latitude": 31.2002
+    },
+    {
+      "id": "xh-yanjiu",
+      "campusId": "xuhui",
+      "name": "徐汇校区-研究生食堂",
+      "shortName": "研究生食堂",
+      "description": "研一楼旁的家常味道",
+      "longitude": 121.4338,
+      "latitude": 31.1996
+    },
+    {
+      "id": "xh-dongmen",
+      "campusId": "xuhui",
+      "name": "徐汇校区-东大门",
+      "shortName": "东大门",
+      "description": "华山路校门",
+      "longitude": 121.4357,
+      "latitude": 31.2007
+    }
+  ],
+  "categories": [
+    {
+      "id": "canteen",
+      "name": "食堂自选"
+    },
+    {
+      "id": "rice",
+      "name": "米饭套餐"
+    },
+    {
+      "id": "noodles",
+      "name": "面档粉面"
+    },
+    {
+      "id": "tea",
+      "name": "茶饮果饮"
+    },
+    {
+      "id": "bakery",
+      "name": "面包烘焙"
+    },
+    {
+      "id": "light",
+      "name": "轻食蔬食"
+    },
+    {
+      "id": "coffee",
+      "name": "咖啡简餐"
+    }
+  ],
+  "shops": [
+    {
+      "id": "mh-yican-selfselect",
+      "campusId": "minhang",
+      "areaId": "mh-yican",
+      "name": "一餐二楼自选",
+      "subtitle": "第一餐饮大楼 · 自选餐厅",
+      "businessType": "dining",
+      "categoryIds": [
+        "canteen",
+        "rice"
+      ],
+      "cuisines": [
+        "本帮家常",
+        "自选套餐"
+      ],
+      "rating": 4.9,
+      "ratingCount": 2864,
+      "monthlySales": 3280,
+      "coverImage": "/static/images/yican-selfselect.jpg",
+      "coverAspect": 1.5,
+      "coverAlt": "一盘热气腾腾的卤肉饭配时蔬",
+      "tags": [
+        "食堂自选",
+        "现炒热菜"
+      ],
+      "discount": {
+        "kind": "percentage",
+        "shortLabel": "午市 8.8 折",
+        "label": "交大专属 · 午市 8.8 折",
+        "detail": "在校师生凭校园卡，工作日 11:00–13:00 自选套餐享 8.8 折（演示优惠，非真实活动）。",
+        "sortWeight": 88,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "一餐",
+        "第一餐饮大楼",
+        "自选",
+        "红烧肉",
+        "番茄炒蛋",
+        "两荤两素",
+        "食堂"
+      ],
+      "highlights": [
+        "十余道热菜每日轮换，荤素自由搭",
+        "套餐配米饭与例汤，下课后吃顿踏实饭"
+      ],
+      "address": "闵行校区第一餐饮大楼二楼",
+      "hours": "午餐 11:00–13:00 · 晚餐 17:00–19:00",
+      "recommendScore": 100,
+      "quote": {
+        "text": "两荤两素不到 20 元，月底也能好好吃饭。",
+        "author": "电院 · 小周"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1580
+    },
+    {
+      "id": "mh-hale-lemon-tea",
+      "campusId": "minhang",
+      "areaId": "mh-hale",
+      "name": "哈乐手打柠檬茶",
+      "subtitle": "哈乐餐厅 · 茶饮果饮",
+      "businessType": "tea",
+      "categoryIds": [
+        "tea"
+      ],
+      "cuisines": [
+        "手打柠檬茶",
+        "鲜果茶"
+      ],
+      "rating": 4.7,
+      "ratingCount": 1286,
+      "monthlySales": 1960,
+      "coverImage": "/static/images/hale-lemon-tea.jpg",
+      "coverAspect": 0.667,
+      "coverAlt": "阳光下一杯加了薄荷与柠檬的冰红茶",
+      "tags": [
+        "手打柠檬茶",
+        "鲜果茶"
+      ],
+      "discount": {
+        "kind": "bundle",
+        "shortLabel": "第二杯半价",
+        "label": "交大专属 · 第二杯半价",
+        "detail": "在校师生到店购买任意大杯柠檬茶，第二杯同款享半价（演示优惠，非真实活动）。",
+        "sortWeight": 65,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "哈乐",
+        "柠檬茶",
+        "果茶",
+        "手打",
+        "少糖",
+        "解腻"
+      ],
+      "highlights": [
+        "香水柠檬现捶出香，茶底每日现泡",
+        "糖度与冰度都能选，清爽不涩口"
+      ],
+      "address": "闵行校区哈乐餐厅一层",
+      "hours": "10:00–22:00",
+      "recommendScore": 97,
+      "quote": {
+        "text": "吃完一餐来一杯，少糖少冰刚刚好。",
+        "author": "密院 · 小林"
+      },
+      "services": [
+        "dine_in",
+        "pickup",
+        "delivery"
+      ],
+      "averageSpendCents": 990
+    },
+    {
+      "id": "mh-yulan-bakery",
+      "campusId": "minhang",
+      "areaId": "mh-yulan",
+      "name": "玉兰苑面包坊",
+      "subtitle": "玉兰苑 · 现烤烘焙",
+      "businessType": "bakery",
+      "categoryIds": [
+        "bakery"
+      ],
+      "cuisines": [
+        "欧包",
+        "可颂",
+        "甜点"
+      ],
+      "rating": 4.9,
+      "ratingCount": 942,
+      "monthlySales": 1310,
+      "coverImage": "/static/images/yulan-bakery.jpg",
+      "coverAspect": 0.667,
+      "coverAlt": "托盘里刚出炉的金黄色可颂",
+      "tags": [
+        "当日现烤",
+        "黄油香气"
+      ],
+      "discount": {
+        "kind": "percentage",
+        "shortLabel": "晚 8 点后 7 折",
+        "label": "交大专属 · 晚 8 点后 7 折",
+        "detail": "每日 20:00 后，在校师生购买当日现烤面包享 7 折（演示优惠，售完即止）。",
+        "sortWeight": 72,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "玉兰苑",
+        "面包",
+        "可颂",
+        "海盐卷",
+        "甜品",
+        "早餐",
+        "下午茶"
+      ],
+      "highlights": [
+        "每日多批次小炉现烤，出炉有提醒",
+        "从小个位数面包到下午茶甜品都能搭"
+      ],
+      "address": "闵行校区玉兰苑时光塔一层",
+      "hours": "07:30–22:00",
+      "recommendScore": 96,
+      "quote": {
+        "text": "海盐卷和可颂轮着买，早八的起床动力。",
+        "author": "外院 · 阿澜"
+      },
+      "services": [
+        "dine_in",
+        "pickup",
+        "delivery"
+      ],
+      "averageSpendCents": 620
+    },
+    {
+      "id": "mh-hale-vegetarian",
+      "campusId": "minhang",
+      "areaId": "mh-hale",
+      "name": "哈乐·蔬食窗口",
+      "subtitle": "哈乐餐厅 · 谷物轻食",
+      "businessType": "light_meal",
+      "categoryIds": [
+        "light",
+        "rice"
+      ],
+      "cuisines": [
+        "谷物碗",
+        "蔬食沙拉"
+      ],
+      "rating": 4.8,
+      "ratingCount": 486,
+      "monthlySales": 730,
+      "coverImage": "/static/images/hale-vegetarian.jpg",
+      "coverAspect": 0.667,
+      "coverAlt": "色彩丰富的谷物碗，配有牛油果、番茄和半颗溏心蛋",
+      "tags": [
+        "蔬食轻负担",
+        "自选酱汁"
+      ],
+      "discount": {
+        "kind": "fixed",
+        "shortLabel": "满 20 减 3",
+        "label": "交大专属 · 满 20 减 3",
+        "detail": "在校师生购买蔬食套餐，单笔满 ¥20 立减 ¥3（演示优惠，不与其他优惠同享）。",
+        "sortWeight": 40,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "哈乐",
+        "轻食",
+        "沙拉",
+        "蔬食",
+        "谷物碗",
+        "减脂",
+        "健康"
+      ],
+      "highlights": [
+        "烤南瓜、鹰嘴豆与当季蔬菜，蛋白质一起补足",
+        "酱汁分装，浓淡由自己掌握"
+      ],
+      "address": "闵行校区哈乐餐厅一层蔬食窗口",
+      "hours": "10:30–21:30",
+      "recommendScore": 91,
+      "quote": {
+        "text": "不想吃太油的时候，就来找这一碗。",
+        "author": "生医工 · 圆圆"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1490
+    },
+    {
+      "id": "mh-yulan-bingjia",
+      "campusId": "minhang",
+      "areaId": "mh-yulan",
+      "name": "玉兰苑·饼家",
+      "subtitle": "玉兰苑 · 现烙饼类",
+      "businessType": "dining",
+      "categoryIds": [
+        "rice",
+        "canteen"
+      ],
+      "cuisines": [
+        "鸡蛋灌饼",
+        "葱油饼"
+      ],
+      "rating": 4.8,
+      "ratingCount": 1560,
+      "monthlySales": 2200,
+      "coverImage": "/static/images/yulan-bingjia.jpg",
+      "coverAspect": 1.775,
+      "coverAlt": "一张卷满鸡肉、生菜和番茄的现烙卷饼",
+      "tags": [
+        "现擀现烙",
+        "早餐人气"
+      ],
+      "discount": {
+        "kind": "gift",
+        "shortLabel": "灌饼免费加蛋",
+        "label": "交大专属 · 灌饼免费加蛋",
+        "detail": "在校师生购买招牌鸡蛋灌饼，免费加一枚鸡蛋（演示优惠，非真实活动）。",
+        "sortWeight": 50,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "玉兰苑",
+        "饼家",
+        "鸡蛋灌饼",
+        "葱油饼",
+        "早餐",
+        "夜宵"
+      ],
+      "highlights": [
+        "现擀面饼在铁板上烙到酥脆",
+        "早餐赶时间也能捧在手里吃"
+      ],
+      "address": "闵行校区玉兰苑外圈商铺",
+      "hours": "06:00–22:00",
+      "recommendScore": 95,
+      "quote": {
+        "text": "八点前排队最短，加里脊肉是隐藏吃法。",
+        "author": "机动 · 阿哲"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 550
+    },
+    {
+      "id": "mh-er-can-beef-noodles",
+      "campusId": "minhang",
+      "areaId": "mh-er-can",
+      "name": "二餐·陈香贵牛肉面",
+      "subtitle": "第二餐饮大楼 · 面档",
+      "businessType": "noodle",
+      "categoryIds": [
+        "noodles"
+      ],
+      "cuisines": [
+        "清汤牛肉面",
+        "番茄牛腩面"
+      ],
+      "rating": 4.6,
+      "ratingCount": 768,
+      "monthlySales": 1120,
+      "coverImage": "/static/images/er-can-beef-noodles.jpg",
+      "coverAspect": 1,
+      "coverAlt": "一碗有溏心蛋、青菜和叉烧的热汤面",
+      "tags": [
+        "清汤牛肉面",
+        "现拉现煮"
+      ],
+      "discount": {
+        "kind": "gift",
+        "shortLabel": "免费续面",
+        "label": "交大专属 · 免费续面",
+        "detail": "在校师生堂食点任意汤面，可免费续一份面（演示优惠，以现场供应为准）。",
+        "sortWeight": 55,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "二餐",
+        "第二餐饮大楼",
+        "牛肉面",
+        "拉面",
+        "番茄牛腩面",
+        "面"
+      ],
+      "highlights": [
+        "清汤慢熬，喝得到牛骨与香料的回甘",
+        "面型可选，现拉现煮更筋道"
+      ],
+      "address": "闵行校区第二餐饮大楼二楼",
+      "hours": "10:30–20:30",
+      "recommendScore": 89,
+      "quote": {
+        "text": "降温天来一碗清汤面，整个人都活过来了。",
+        "author": "船建 · 老徐"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 2200
+    },
+    {
+      "id": "mh-yulan-canbao",
+      "campusId": "minhang",
+      "areaId": "mh-yulan",
+      "name": "玉兰苑·餐堡",
+      "subtitle": "玉兰苑 · 港式热食",
+      "businessType": "dining",
+      "categoryIds": [
+        "bakery",
+        "rice"
+      ],
+      "cuisines": [
+        "菠萝包",
+        "餐蛋包",
+        "港式小吃"
+      ],
+      "rating": 4.7,
+      "ratingCount": 684,
+      "monthlySales": 1020,
+      "coverImage": "/static/images/yulan-canbao.jpg",
+      "coverAspect": 1.5,
+      "coverAlt": "面包架上整齐摆放的各式现烤面包",
+      "tags": [
+        "港式餐包",
+        "现烤热食"
+      ],
+      "discount": {
+        "kind": "fixed",
+        "shortLabel": "套餐立减 3 元",
+        "label": "交大专属 · 套餐立减 3 元",
+        "detail": "在校师生选购任意餐包加饮品套餐，立减 ¥3（演示优惠，非真实活动）。",
+        "sortWeight": 35,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "玉兰苑",
+        "餐堡",
+        "菠萝包",
+        "港式",
+        "餐蛋包",
+        "夜宵"
+      ],
+      "highlights": [
+        "菠萝包夹冰黄油，冷热交融",
+        "晚自习后的热乎一口，营业到深夜"
+      ],
+      "address": "闵行校区玉兰苑外圈商铺",
+      "hours": "10:30–23:30",
+      "recommendScore": 90,
+      "quote": {
+        "text": "菠萝包要趁热吃，配冻柠茶是标准答案。",
+        "author": "安泰 · 小唐"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 980
+    },
+    {
+      "id": "xh-second-canteen",
+      "campusId": "xuhui",
+      "areaId": "xh-dier",
+      "name": "徐汇第二食堂·自选餐厅",
+      "subtitle": "第二食堂 · 本帮自选",
+      "businessType": "dining",
+      "categoryIds": [
+        "canteen",
+        "rice"
+      ],
+      "cuisines": [
+        "本帮家常",
+        "自选套餐"
+      ],
+      "rating": 4.8,
+      "ratingCount": 853,
+      "monthlySales": 1620,
+      "coverImage": "/static/images/xuhui-selfselect.jpg",
+      "coverAspect": 1.5,
+      "coverAlt": "一份有米饭、汤和小菜的食堂套餐",
+      "tags": [
+        "本帮风味",
+        "自选窗口"
+      ],
+      "discount": {
+        "kind": "percentage",
+        "shortLabel": "午餐 9 折",
+        "label": "交大专属 · 午餐 9 折",
+        "detail": "在校师生于工作日 11:00–13:00 购买自选套餐享 9 折（演示优惠，非真实活动）。",
+        "sortWeight": 90,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "徐汇",
+        "第二食堂",
+        "二食",
+        "自选",
+        "红烧肉",
+        "套餐",
+        "食堂"
+      ],
+      "highlights": [
+        "浓油赤酱的本帮味，校内就能吃到",
+        "荤素自选，出餐快、口味稳"
+      ],
+      "address": "徐汇校区第二食堂一楼",
+      "hours": "午餐 11:00–13:00 · 晚餐 17:00–19:00",
+      "recommendScore": 100,
+      "quote": {
+        "text": "来徐汇找同学，被带来吃了一次就记住了。",
+        "author": "闵行 · 阿杰"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1380
+    },
+    {
+      "id": "xh-second-canteen-flavor",
+      "campusId": "xuhui",
+      "areaId": "xh-dier",
+      "name": "徐汇第二食堂·风味档口",
+      "subtitle": "第二食堂 · 特色档口",
+      "businessType": "dining",
+      "categoryIds": [
+        "rice",
+        "noodles"
+      ],
+      "cuisines": [
+        "特色烤鱼饭",
+        "卤肉面",
+        "川湘风味"
+      ],
+      "rating": 4.7,
+      "ratingCount": 612,
+      "monthlySales": 980,
+      "coverImage": "/static/images/xuhui-flavor.jpg",
+      "coverAspect": 1.132,
+      "coverAlt": "蓝色盘子里拌了豆芽与香菜的卤肉面",
+      "tags": [
+        "特色烤鱼饭",
+        "卤肉面"
+      ],
+      "discount": {
+        "kind": "fixed",
+        "shortLabel": "满 25 减 4",
+        "label": "交大专属 · 满 25 减 4",
+        "detail": "在校师生在风味档口单笔消费满 ¥25 立减 ¥4（演示优惠，非真实活动）。",
+        "sortWeight": 42,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "徐汇",
+        "第二食堂",
+        "风味档口",
+        "烤鱼",
+        "卤肉面",
+        "川湘"
+      ],
+      "highlights": [
+        "烤鱼饭外焦里嫩，配菜吸足豆豉汁",
+        "卤肉肥瘦相间，一碗面两种满足"
+      ],
+      "address": "徐汇校区第二食堂一楼风味档口",
+      "hours": "10:30–20:00",
+      "recommendScore": 94,
+      "quote": {
+        "text": "想吃重口的时候，烤鱼饭是稳稳的安全牌。",
+        "author": "法学院 · 橙子"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1800
+    },
+    {
+      "id": "xh-haolin-noodles",
+      "campusId": "xuhui",
+      "areaId": "xh-dier",
+      "name": "好林面馆",
+      "subtitle": "第二食堂侧边 · 现煮面馆",
+      "businessType": "noodle",
+      "categoryIds": [
+        "noodles"
+      ],
+      "cuisines": [
+        "牛肉面",
+        "葱油拌面",
+        "汤面"
+      ],
+      "rating": 4.7,
+      "ratingCount": 495,
+      "monthlySales": 830,
+      "coverImage": "/static/images/haolin-noodles.jpg",
+      "coverAspect": 0.667,
+      "coverAlt": "深色桌面上的一碗热汤面，配勺子与筷子",
+      "tags": [
+        "现煮面馆",
+        "汤头清爽"
+      ],
+      "discount": {
+        "kind": "gift",
+        "shortLabel": "加面不加价",
+        "label": "交大专属 · 加面不加价",
+        "detail": "在校师生点任意面食，可免费加一份面（演示优惠，以现场供应为准）。",
+        "sortWeight": 58,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "徐汇",
+        "好林面馆",
+        "牛肉面",
+        "葱油拌面",
+        "面馆",
+        "汤面"
+      ],
+      "highlights": [
+        "小锅现煮，上桌还是滚烫的",
+        "汤底清亮不寡淡，面条爽滑有嚼劲"
+      ],
+      "address": "徐汇校区第二食堂侧边",
+      "hours": "10:30–20:30",
+      "recommendScore": 92,
+      "quote": {
+        "text": "晚上来太晚就卖完了，想吃要趁早。",
+        "author": "化工 · 森森"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1500
+    },
+    {
+      "id": "xh-graduate-canteen",
+      "campusId": "xuhui",
+      "areaId": "xh-yanjiu",
+      "name": "徐汇研究生食堂",
+      "subtitle": "研一楼旁 · 家常小炒",
+      "businessType": "dining",
+      "categoryIds": [
+        "canteen",
+        "rice"
+      ],
+      "cuisines": [
+        "家常小炒",
+        "套餐饭"
+      ],
+      "rating": 4.6,
+      "ratingCount": 377,
+      "monthlySales": 690,
+      "coverImage": "/static/images/xuhui-graduate.jpg",
+      "coverAspect": 1.503,
+      "coverAlt": "餐桌上一份热乎的煲仔饭配小菜",
+      "tags": [
+        "安静食堂",
+        "家常小炒"
+      ],
+      "discount": {
+        "kind": "gift",
+        "shortLabel": "米饭免费续",
+        "label": "交大专属 · 米饭免费续",
+        "detail": "在校师生在研究生食堂点套餐，米饭可免费续一次（演示优惠，以现场供应为准）。",
+        "sortWeight": 45,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "徐汇",
+        "研究生食堂",
+        "研食",
+        "小炒",
+        "家常菜",
+        "套餐"
+      ],
+      "highlights": [
+        "人少安静，适合想慢慢吃饭的中午",
+        "家常小炒现点现做，锅气十足"
+      ],
+      "address": "徐汇校区研一楼旁",
+      "hours": "午餐 11:00–13:00 · 晚餐 17:00–19:00",
+      "recommendScore": 88,
+      "quote": {
+        "text": "不想挤二食的时候，就拐来这里吃小炒。",
+        "author": "材料 · 小许"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1450
+    },
+    {
+      "id": "xh-second-canteen-west",
+      "campusId": "xuhui",
+      "areaId": "xh-dier",
+      "name": "徐汇第二食堂·西餐厅",
+      "subtitle": "第二食堂侧边 · 咖啡简餐",
+      "businessType": "cafe",
+      "categoryIds": [
+        "coffee",
+        "noodles"
+      ],
+      "cuisines": [
+        "意面",
+        "咖啡",
+        "简餐"
+      ],
+      "rating": 4.6,
+      "ratingCount": 520,
+      "monthlySales": 710,
+      "coverImage": "/static/images/xuhui-west-restaurant.jpg",
+      "coverAspect": 0.667,
+      "coverAlt": "木桌上的拿铁拉花与一小杯咖啡",
+      "tags": [
+        "咖啡轻食",
+        "约会小聚"
+      ],
+      "discount": {
+        "kind": "percentage",
+        "shortLabel": "饮品 8 折",
+        "label": "交大专属 · 饮品 8 折",
+        "detail": "在校师生工作日 14:00–17:00 购买饮品享 8 折（演示优惠，非真实活动）。",
+        "sortWeight": 80,
+        "studentOnly": true
+      },
+      "searchTerms": [
+        "徐汇",
+        "第二食堂",
+        "西餐厅",
+        "咖啡",
+        "拿铁",
+        "意面",
+        "下午茶"
+      ],
+      "highlights": [
+        "下午茶时段有安静靠窗位",
+        "咖啡和热食都兼顾，不用转场"
+      ],
+      "address": "徐汇校区第二食堂侧边",
+      "hours": "10:00–21:30",
+      "recommendScore": 90,
+      "quote": {
+        "text": "约同学聊项目，一杯拿铁能坐一下午。",
+        "author": "文创 · 小顾"
+      },
+      "services": [
+        "dine_in",
+        "pickup"
+      ],
+      "averageSpendCents": 1200
+    }
+  ],
+  "products": [
+    {
+      "id": "p-yican-set",
+      "shopId": "mh-yican-selfselect",
+      "section": "自选套餐",
+      "name": "自选套餐",
+      "description": "每日现炒热菜，荤素自由搭配，套餐配米饭与例汤。",
+      "priceCents": 1580,
+      "originalPriceCents": 1800,
+      "badge": "回头客首选",
+      "specGroups": [
+        {
+          "name": "套餐",
+          "required": true,
+          "options": [
+            {
+              "name": "一荤两素",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "两荤两素",
+              "priceDeltaCents": 400
+            },
+            {
+              "name": "三荤两素",
+              "priceDeltaCents": 900
+            }
+          ]
+        },
+        {
+          "name": "主食",
+          "required": false,
+          "options": [
+            {
+              "name": "米饭",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加饭",
+              "priceDeltaCents": 100
+            },
+            {
+              "name": "杂粮饭",
+              "priceDeltaCents": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-yican-braised-pork",
+      "shopId": "mh-yican-selfselect",
+      "section": "自选套餐",
+      "name": "本帮红烧肉",
+      "description": "浓油赤酱、肥而不腻，单点加菜的白米饭杀手。",
+      "priceCents": 900,
+      "specGroups": [
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "小份",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大份",
+              "priceDeltaCents": 500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-yican-tomato-egg",
+      "shopId": "mh-yican-selfselect",
+      "section": "自选套餐",
+      "name": "番茄炒蛋",
+      "description": "酸甜多汁的国民家常菜，拌饭尤其香。",
+      "priceCents": 500,
+      "specGroups": [
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "小份",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大份",
+              "priceDeltaCents": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-hale-lemon",
+      "shopId": "mh-hale-lemon-tea",
+      "section": "人气招牌",
+      "name": "招牌手打柠檬茶",
+      "description": "香水柠檬现捶出香，茶底每日现泡，清爽不涩。",
+      "priceCents": 990,
+      "originalPriceCents": 1200,
+      "badge": "人气 TOP 1",
+      "specGroups": [
+        {
+          "name": "杯型",
+          "required": true,
+          "options": [
+            {
+              "name": "中杯",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大杯",
+              "priceDeltaCents": 300
+            }
+          ]
+        },
+        {
+          "name": "甜度",
+          "required": true,
+          "options": [
+            {
+              "name": "三分糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "少糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "正常糖",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "冰度",
+          "required": true,
+          "options": [
+            {
+              "name": "去冰",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "少冰",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "正常冰",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-hale-grapefruit",
+      "shopId": "mh-hale-lemon-tea",
+      "section": "人气招牌",
+      "name": "满杯红柚柠檬茶",
+      "description": "大片红柚果肉加柠檬，茶香里带一点微苦的清爽。",
+      "priceCents": 1290,
+      "originalPriceCents": 1500,
+      "badge": "清爽推荐",
+      "specGroups": [
+        {
+          "name": "杯型",
+          "required": true,
+          "options": [
+            {
+              "name": "中杯",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大杯",
+              "priceDeltaCents": 300
+            }
+          ]
+        },
+        {
+          "name": "冰度",
+          "required": true,
+          "options": [
+            {
+              "name": "少冰",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "去冰",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "正常冰",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-yulan-croissant",
+      "shopId": "mh-yulan-bakery",
+      "section": "刚出炉",
+      "name": "黄油可颂",
+      "description": "外层酥到掉渣，内里是蜂窝状的柔软组织。",
+      "priceCents": 680,
+      "originalPriceCents": 800,
+      "badge": "出炉必点",
+      "specGroups": [
+        {
+          "name": "口味",
+          "required": true,
+          "options": [
+            {
+              "name": "原味黄油",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "海盐芝士",
+              "priceDeltaCents": 200
+            }
+          ]
+        },
+        {
+          "name": "加热",
+          "required": false,
+          "options": [
+            {
+              "name": "常温",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "现场复烤",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-yulan-sea-salt-roll",
+      "shopId": "mh-yulan-bakery",
+      "section": "刚出炉",
+      "name": "海盐卷",
+      "description": "底部脆脆的，带着淡淡海盐与发酵黄油香。",
+      "priceCents": 620,
+      "badge": "下午茶搭子",
+      "specGroups": [
+        {
+          "name": "规格",
+          "required": true,
+          "options": [
+            {
+              "name": "单只",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "三只装",
+              "priceDeltaCents": 1200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-yulan-matcha-mousse",
+      "shopId": "mh-yulan-bakery",
+      "section": "甜点柜",
+      "name": "抹茶提子慕斯",
+      "description": "宇治抹茶的微苦与提子清甜层层交叠，口感轻盈。",
+      "priceCents": 1580,
+      "badge": "季节限定",
+      "specGroups": [
+        {
+          "name": "规格",
+          "required": true,
+          "options": [
+            {
+              "name": "单人份",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "双人份",
+              "priceDeltaCents": 1400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-veg-grain-bowl",
+      "shopId": "mh-hale-vegetarian",
+      "section": "谷物碗",
+      "name": "烤南瓜鹰嘴豆谷物碗",
+      "description": "烤南瓜的甜、鹰嘴豆的绵密和时蔬的清脆，一碗刚好。",
+      "priceCents": 1690,
+      "badge": "人气推荐",
+      "specGroups": [
+        {
+          "name": "主食",
+          "required": true,
+          "options": [
+            {
+              "name": "糙米",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "藜麦",
+              "priceDeltaCents": 300
+            }
+          ]
+        },
+        {
+          "name": "酱汁",
+          "required": true,
+          "options": [
+            {
+              "name": "油醋汁",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "芝麻酱",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "泰式酸辣汁",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-veg-tofu-salad",
+      "shopId": "mh-hale-vegetarian",
+      "section": "谷物碗",
+      "name": "香煎豆腐温沙拉",
+      "description": "外皮金黄的香煎豆腐，搭配脆生菜与烤彩椒。",
+      "priceCents": 1490,
+      "specGroups": [
+        {
+          "name": "加料",
+          "required": false,
+          "options": [
+            {
+              "name": "不加",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "溏心蛋",
+              "priceDeltaCents": 200
+            },
+            {
+              "name": "牛油果",
+              "priceDeltaCents": 500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-bingjia-pancake",
+      "shopId": "mh-yulan-bingjia",
+      "section": "现烙饼类",
+      "name": "招牌鸡蛋灌饼",
+      "description": "现擀现烙，蛋液灌进鼓起的饼皮里，刷上微甜酱香。",
+      "priceCents": 800,
+      "originalPriceCents": 1000,
+      "badge": "早餐人气王",
+      "specGroups": [
+        {
+          "name": "加料",
+          "required": true,
+          "options": [
+            {
+              "name": "经典原味",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加里脊肉",
+              "priceDeltaCents": 300
+            },
+            {
+              "name": "加鸡排",
+              "priceDeltaCents": 400
+            },
+            {
+              "name": "加双蛋",
+              "priceDeltaCents": 200
+            }
+          ]
+        },
+        {
+          "name": "辣度",
+          "required": true,
+          "options": [
+            {
+              "name": "不辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "微辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加辣",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-bingjia-scallion",
+      "shopId": "mh-yulan-bingjia",
+      "section": "现烙饼类",
+      "name": "老上海葱油饼",
+      "description": "层层起酥，葱香在铁板上被热油唤醒。",
+      "priceCents": 550,
+      "specGroups": [
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "单张",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加蛋",
+              "priceDeltaCents": 200
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-er-beef-noodles",
+      "shopId": "mh-er-can-beef-noodles",
+      "section": "汤面",
+      "name": "招牌清汤牛肉面",
+      "description": "牛骨清汤慢熬，现切牛肉配萝卜，鲜香清亮。",
+      "priceCents": 2200,
+      "originalPriceCents": 2600,
+      "badge": "招牌",
+      "specGroups": [
+        {
+          "name": "面型",
+          "required": true,
+          "options": [
+            {
+              "name": "毛细",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "细面",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "宽面",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "辣度",
+          "required": true,
+          "options": [
+            {
+              "name": "清汤原味",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "微辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加辣",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-er-tomato-beef-noodles",
+      "shopId": "mh-er-can-beef-noodles",
+      "section": "汤面",
+      "name": "番茄牛腩面",
+      "description": "番茄熬到起沙，牛腩软烂入味，每口都是浓浓汤底。",
+      "priceCents": 2600,
+      "specGroups": [
+        {
+          "name": "面型",
+          "required": true,
+          "options": [
+            {
+              "name": "毛细",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "细面",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "宽面",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "标准",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加面",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-canbao-pineapple",
+      "shopId": "mh-yulan-canbao",
+      "section": "港式餐包",
+      "name": "冰火菠萝包",
+      "description": "热菠萝包夹厚切冰黄油，外酥内软，冰火交融。",
+      "priceCents": 980,
+      "badge": "店长推荐",
+      "specGroups": [
+        {
+          "name": "搭配",
+          "required": true,
+          "options": [
+            {
+              "name": "单点",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "配冻柠茶",
+              "priceDeltaCents": 800
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-canbao-egg-cheese",
+      "shopId": "mh-yulan-canbao",
+      "section": "港式餐包",
+      "name": "餐蛋芝士包",
+      "description": "自制餐肉、流心蛋和融化芝士，一口下去超满足。",
+      "priceCents": 1380,
+      "specGroups": [
+        {
+          "name": "鸡蛋",
+          "required": true,
+          "options": [
+            {
+              "name": "溏心蛋",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "全熟蛋",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "搭配",
+          "required": false,
+          "options": [
+            {
+              "name": "单点",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加薯角",
+              "priceDeltaCents": 500
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-self-set",
+      "shopId": "xh-second-canteen",
+      "section": "自选套餐",
+      "name": "本帮自选套餐",
+      "description": "每日轮换本帮热菜，浓油赤酱与清爽时蔬都能自选。",
+      "priceCents": 1380,
+      "originalPriceCents": 1600,
+      "badge": "食堂人气王",
+      "specGroups": [
+        {
+          "name": "套餐",
+          "required": true,
+          "options": [
+            {
+              "name": "一荤两素",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "两荤两素",
+              "priceDeltaCents": 400
+            },
+            {
+              "name": "三荤一素",
+              "priceDeltaCents": 800
+            }
+          ]
+        },
+        {
+          "name": "主食",
+          "required": false,
+          "options": [
+            {
+              "name": "米饭",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "杂粮饭",
+              "priceDeltaCents": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-braised-pork",
+      "shopId": "xh-second-canteen",
+      "section": "自选套餐",
+      "name": "本帮红烧肉",
+      "description": "慢火收汁，五花肉软糯油亮，经典上海味道。",
+      "priceCents": 1200,
+      "specGroups": [
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "小份",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大份",
+              "priceDeltaCents": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-grilled-fish",
+      "shopId": "xh-second-canteen-flavor",
+      "section": "风味主食",
+      "name": "豆豉风味烤鱼饭",
+      "description": "鱼皮烤到微焦，豆豉香渗进鱼肉，配菜吸饱汤汁。",
+      "priceCents": 2600,
+      "originalPriceCents": 3000,
+      "badge": "档口招牌",
+      "specGroups": [
+        {
+          "name": "辣度",
+          "required": true,
+          "options": [
+            {
+              "name": "不辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "微辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "中辣",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "加料",
+          "required": false,
+          "options": [
+            {
+              "name": "不加",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "金针菇",
+              "priceDeltaCents": 200
+            },
+            {
+              "name": "午餐肉",
+              "priceDeltaCents": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-pork-noodles",
+      "shopId": "xh-second-canteen-flavor",
+      "section": "风味主食",
+      "name": "台式卤肉面",
+      "description": "手切卤肉带一点胶质，拌开每根面都裹满酱汁。",
+      "priceCents": 1800,
+      "specGroups": [
+        {
+          "name": "面型",
+          "required": true,
+          "options": [
+            {
+              "name": "细面",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "宽面",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "加料",
+          "required": false,
+          "options": [
+            {
+              "name": "不加",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "卤蛋",
+              "priceDeltaCents": 200
+            },
+            {
+              "name": "加卤肉",
+              "priceDeltaCents": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-haolin-beef-noodles",
+      "shopId": "xh-haolin-noodles",
+      "section": "现煮面",
+      "name": "招牌牛肉面",
+      "description": "清亮的牛骨汤头，配上软烂牛腩和现煮细面。",
+      "priceCents": 1800,
+      "badge": "暖胃首选",
+      "specGroups": [
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "标准",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加面",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "辣度",
+          "required": true,
+          "options": [
+            {
+              "name": "原味清汤",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "微辣",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-haolin-scallion-noodles",
+      "shopId": "xh-haolin-noodles",
+      "section": "现煮面",
+      "name": "开洋葱油拌面",
+      "description": "熬到焦香的开洋葱油，搭配有嚼劲的碱水面。",
+      "priceCents": 1500,
+      "specGroups": [
+        {
+          "name": "份量",
+          "required": true,
+          "options": [
+            {
+              "name": "标准",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加面",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "配汤",
+          "required": true,
+          "options": [
+            {
+              "name": "清汤",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "番茄蛋汤",
+              "priceDeltaCents": 300
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-grad-set",
+      "shopId": "xh-graduate-canteen",
+      "section": "家常套餐",
+      "name": "家常小炒套餐",
+      "description": "两荤一素的搭配，现点现炒，吃得到锅气。",
+      "priceCents": 1450,
+      "badge": "午饭首选",
+      "specGroups": [
+        {
+          "name": "套餐",
+          "required": true,
+          "options": [
+            {
+              "name": "一荤两素",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "两荤一素",
+              "priceDeltaCents": 250
+            }
+          ]
+        },
+        {
+          "name": "主食",
+          "required": true,
+          "options": [
+            {
+              "name": "米饭",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "杂粮饭",
+              "priceDeltaCents": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-grad-beef",
+      "shopId": "xh-graduate-canteen",
+      "section": "家常套餐",
+      "name": "小炒黄牛肉",
+      "description": "大火快炒的黄牛肉嫩而不柴，香辣开胃。",
+      "priceCents": 1800,
+      "specGroups": [
+        {
+          "name": "辣度",
+          "required": true,
+          "options": [
+            {
+              "name": "不辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "微辣",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加辣",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-west-latte",
+      "shopId": "xh-second-canteen-west",
+      "section": "咖啡与主食",
+      "name": "燕麦拿铁",
+      "description": "双份浓缩配绵密燕麦奶，坚果香与咖啡平衡。",
+      "priceCents": 1600,
+      "originalPriceCents": 2000,
+      "badge": "下午茶推荐",
+      "specGroups": [
+        {
+          "name": "温度",
+          "required": true,
+          "options": [
+            {
+              "name": "热",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "冰",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "杯型",
+          "required": true,
+          "options": [
+            {
+              "name": "中杯",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大杯",
+              "priceDeltaCents": 400
+            }
+          ]
+        },
+        {
+          "name": "糖度",
+          "required": true,
+          "options": [
+            {
+              "name": "无糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "少糖",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-xh-west-pasta",
+      "shopId": "xh-second-canteen-west",
+      "section": "咖啡与主食",
+      "name": "番茄肉酱意面",
+      "description": "慢炖番茄肉酱裹住每一根意面，酸甜浓郁。",
+      "priceCents": 2600,
+      "specGroups": [
+        {
+          "name": "加料",
+          "required": false,
+          "options": [
+            {
+              "name": "不加",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "加芝士",
+              "priceDeltaCents": 300
+            },
+            {
+              "name": "加牛肉粒",
+              "priceDeltaCents": 600
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-hale-passionfruit-tea",
+      "shopId": "mh-hale-lemon-tea",
+      "section": "清爽果茶",
+      "name": "满杯百香果绿茶",
+      "description": "鲜萃绿茶撞上百香果籽，酸甜清爽，果香很有存在感。",
+      "priceCents": 1190,
+      "originalPriceCents": 1390,
+      "badge": "清爽新品",
+      "specGroups": [
+        {
+          "name": "杯型",
+          "required": true,
+          "options": [
+            {
+              "name": "中杯",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大杯",
+              "priceDeltaCents": 300
+            }
+          ]
+        },
+        {
+          "name": "甜度",
+          "required": true,
+          "options": [
+            {
+              "name": "三分糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "少糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "正常糖",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "冰度",
+          "required": true,
+          "options": [
+            {
+              "name": "去冰",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "少冰",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "正常冰",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-hale-osmanthus-latte",
+      "shopId": "mh-hale-lemon-tea",
+      "section": "醇香奶茶",
+      "name": "桂花乌龙拿铁",
+      "description": "桂花香与乌龙茶底融入鲜奶，茶香清扬，口感顺滑不腻。",
+      "priceCents": 1490,
+      "badge": "人气回归",
+      "specGroups": [
+        {
+          "name": "杯型",
+          "required": true,
+          "options": [
+            {
+              "name": "中杯",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "大杯",
+              "priceDeltaCents": 300
+            }
+          ]
+        },
+        {
+          "name": "温度",
+          "required": true,
+          "options": [
+            {
+              "name": "热",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "冰",
+              "priceDeltaCents": 0
+            }
+          ]
+        },
+        {
+          "name": "甜度",
+          "required": true,
+          "options": [
+            {
+              "name": "无糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "三分糖",
+              "priceDeltaCents": 0
+            },
+            {
+              "name": "少糖",
+              "priceDeltaCents": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-yican-1",
+      "shopId": "mh-yican-selfselect",
+      "author": "陈同学",
+      "identity": "大三 · 电院",
+      "avatarInitial": "陈",
+      "rating": 5,
+      "content": "两荤两素分量很足，红烧肉和番茄炒蛋每次都会拿。错峰来不用排太久。",
+      "tags": [
+        "分量足",
+        "家常味"
+      ],
+      "createdAt": "2026-12-18",
+      "likes": 128
+    },
+    {
+      "id": "r-yican-2",
+      "shopId": "mh-yican-selfselect",
+      "author": "小周",
+      "identity": "大四 · 机动",
+      "avatarInitial": "周",
+      "rating": 5,
+      "content": "下课上二楼就能吃，出餐快，汤和饭都热乎。",
+      "tags": [
+        "出餐快"
+      ],
+      "createdAt": "2026-12-15",
+      "likes": 47
+    },
+    {
+      "id": "r-lemon-1",
+      "shopId": "mh-hale-lemon-tea",
+      "author": "小林",
+      "identity": "大二 · 密院",
+      "avatarInitial": "林",
+      "rating": 5,
+      "content": "锤得很香，少糖少冰对我来说甜度刚好。吃完一餐来一杯特别解腻。",
+      "tags": [
+        "清爽解腻",
+        "少糖友好"
+      ],
+      "createdAt": "2026-12-19",
+      "likes": 74
+    },
+    {
+      "id": "r-bakery-1",
+      "shopId": "mh-yulan-bakery",
+      "author": "阿澜",
+      "identity": "大二 · 外院",
+      "avatarInitial": "澜",
+      "rating": 5,
+      "content": "海盐卷底部脆脆的，可颂也很酥。晚课回来刚好能赶上八点后的打折。",
+      "tags": [
+        "现烤酥脆",
+        "晚八点友好"
+      ],
+      "createdAt": "2026-12-17",
+      "likes": 63
+    },
+    {
+      "id": "r-vegetarian-1",
+      "shopId": "mh-hale-vegetarian",
+      "author": "圆圆",
+      "identity": "研一 · 生医工",
+      "avatarInitial": "圆",
+      "rating": 5,
+      "content": "烤南瓜很甜，鹰嘴豆也够绵。油醋汁分量刚刚好，吃完不会觉得负担重。",
+      "tags": [
+        "健康轻负担",
+        "蔬菜新鲜"
+      ],
+      "createdAt": "2026-12-16",
+      "likes": 39
+    },
+    {
+      "id": "r-bingjia-1",
+      "shopId": "mh-yulan-bingjia",
+      "author": "阿哲",
+      "identity": "大三 · 机动",
+      "avatarInitial": "哲",
+      "rating": 5,
+      "content": "饼皮是现擀的，边边很脆。加里脊肉和微辣是我的固定搭配。",
+      "tags": [
+        "现擀现烙",
+        "早餐首选"
+      ],
+      "createdAt": "2026-12-20",
+      "likes": 86
+    },
+    {
+      "id": "r-er-beef-1",
+      "shopId": "mh-er-can-beef-noodles",
+      "author": "老徐",
+      "identity": "研二 · 船建",
+      "avatarInitial": "徐",
+      "rating": 5,
+      "content": "清汤很鲜，喝完不口干。续面对运动完的人来说太友好了。",
+      "tags": [
+        "汤头鲜",
+        "管饱"
+      ],
+      "createdAt": "2026-12-14",
+      "likes": 35
+    },
+    {
+      "id": "r-canbao-1",
+      "shopId": "mh-yulan-canbao",
+      "author": "小唐",
+      "identity": "大四 · 安泰",
+      "avatarInitial": "唐",
+      "rating": 4,
+      "content": "菠萝包热乎乎的，黄油融化得刚好。晚自习结束来一个，治愈。",
+      "tags": [
+        "夜宵友好",
+        "港式风味"
+      ],
+      "createdAt": "2026-12-13",
+      "likes": 29
+    },
+    {
+      "id": "r-xh-self-1",
+      "shopId": "xh-second-canteen",
+      "author": "阿杰",
+      "identity": "大三 · 电院",
+      "avatarInitial": "杰",
+      "rating": 5,
+      "content": "从闵行来徐汇找同学，被带来这里。红烧肉确实名不虚传，本帮味很正。",
+      "tags": [
+        "本帮味正",
+        "选择丰富"
+      ],
+      "createdAt": "2026-12-18",
+      "likes": 91
+    },
+    {
+      "id": "r-xh-flavor-1",
+      "shopId": "xh-second-canteen-flavor",
+      "author": "橙子",
+      "identity": "研一 · 凯原",
+      "avatarInitial": "橙",
+      "rating": 5,
+      "content": "烤鱼外焦里嫩，豆豉汁拌饭很好吃。建议两人分一份再加个卤肉面。",
+      "tags": [
+        "烤鱼入味",
+        "分量实在"
+      ],
+      "createdAt": "2026-12-12",
+      "likes": 54
+    },
+    {
+      "id": "r-haolin-1",
+      "shopId": "xh-haolin-noodles",
+      "author": "森森",
+      "identity": "大四 · 化工",
+      "avatarInitial": "森",
+      "rating": 4,
+      "content": "面条现煮，上桌很烫。汤底偏清淡但很鲜，喜欢重口的可以自己加辣。",
+      "tags": [
+        "现煮筋道",
+        "清淡鲜香"
+      ],
+      "createdAt": "2026-12-11",
+      "likes": 22
+    },
+    {
+      "id": "r-graduate-1",
+      "shopId": "xh-graduate-canteen",
+      "author": "小许",
+      "identity": "研三 · 材料",
+      "avatarInitial": "许",
+      "rating": 5,
+      "content": "人少不用抢座位，小炒是现点现做的。米饭免费续，男生也能吃饱。",
+      "tags": [
+        "安静",
+        "现炒锅气"
+      ],
+      "createdAt": "2026-12-10",
+      "likes": 27
+    },
+    {
+      "id": "r-west-1",
+      "shopId": "xh-second-canteen-west",
+      "author": "小顾",
+      "identity": "大三 · 文创",
+      "avatarInitial": "顾",
+      "rating": 5,
+      "content": "下午四点来靠窗位很安静，燕麦拿铁有坚果香。聊项目或看论文都合适。",
+      "tags": [
+        "环境安静",
+        "咖啡香"
+      ],
+      "createdAt": "2026-12-09",
+      "likes": 31
+    }
+  ],
+  "services": [
+    {
+      "key": "food",
+      "label": "美食外卖",
+      "icon": "food",
+      "tone": "tomato",
+      "title": "美食外卖 · 即将上线",
+      "notice": "正在对接校方接口",
+      "description": "让热乎的校园味，在宿舍楼下等你。",
+      "features": [
+        "校内骑手与宿舍楼取餐点",
+        "按预约时间送餐，下课刚好取",
+        "拼单满减与学生专享套餐"
+      ],
+      "footnote": "目前仅提供到店 / 自取的信息展示，外卖预定处于演示阶段。"
+    },
+    {
+      "key": "study",
+      "label": "自习空间",
+      "icon": "study",
+      "tone": "sky",
+      "title": "自习空间 · 即将上线",
+      "notice": "正在对接校方接口",
+      "description": "图书馆、教学楼空教室与通宵自习室，一页看清。",
+      "features": [
+        "教学楼空教室实时查询",
+        "图书馆座位余量提醒",
+        "安静指数与插座分布参考"
+      ],
+      "footnote": "空间开放信息以学校官方当日通知为准，当前为功能预告。"
+    },
+    {
+      "key": "clinic",
+      "label": "校医院",
+      "icon": "clinic",
+      "tone": "mint",
+      "title": "校医院服务 · 即将上线",
+      "notice": "正在对接校方接口",
+      "description": "门诊时间、科室导航与就医流程，不再临时找攻略。",
+      "features": [
+        "门诊排班与挂号入口",
+        "校医院科室与步行导航",
+        "学生医保与转诊流程指引"
+      ],
+      "footnote": "就医信息以校医院官方发布为准，当前为功能预告。"
+    },
+    {
+      "key": "care",
+      "label": "文印洗护",
+      "icon": "print",
+      "tone": "sun",
+      "title": "文印洗护 · 即将上线",
+      "notice": "正在对接校方接口",
+      "description": "文印店、洗衣房与生活服务，位置和营业时间都帮你整理好。",
+      "features": [
+        "校内文印店价格与营业时间",
+        "自助洗衣房空闲状态",
+        "周边生活服务一键导航"
+      ],
+      "footnote": "商家与服务信息均为演示内容，不构成真实服务承诺。"
+    }
+  ]
+}
