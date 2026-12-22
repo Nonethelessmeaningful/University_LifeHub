@@ -12,26 +12,30 @@ const uni =
 const pagesBase = process.env.GITHUB_PAGES_BASE
 
 /**
- * uni-app 的模板会把 /static/** 原样写进 H5 JavaScript；设置 Vite base 后它们仍不会
- * 自动带项目子路径。仅在 Pages 构建时统一补上 /<repo>/，避免部署后图片、图标 404。
+ * uni-app H5 的运行时会给 /static/** 自动拼 base，但编译模板中的纯字符串图标路径时
+ * 又会先拼一次 base。页面部署在 /<repo>/ 时因此出现 /<repo>/<repo>/static 双前缀。
+ * 仅在 Pages 构建时把编译器预拼的字符串还原为 /static/**，统一交给运行时处理；
+ * 本地默认构建不走该插件，保持原有行为。
  */
-function githubPagesStaticAssets(base: string): Plugin {
+function normalizeUniSubpathStaticAssets(base: string): Plugin {
   const normalizedBase = `/${base.replace(/^\/+|\/+$/g, '')}/`
   return {
-    name: 'github-pages-static-assets',
+    name: 'normalize-uni-subpath-static-assets',
     apply: 'build',
     enforce: 'post',
     renderChunk(code) {
-      if (!code.includes('/static/')) return null
-      return {
-        code: code.replace(/(["'\`])\/static\//g, `$1${normalizedBase}static/`),
-        map: null,
+      const compiledPrefix = `${normalizedBase}static/`
+      if (!code.includes(compiledPrefix)) return null
+      let nextCode = code
+      for (const quote of ['"', "'", '`']) {
+        nextCode = nextCode.split(`${quote}${compiledPrefix}`).join(`${quote}/static/`)
       }
+      return nextCode === code ? null : { code: nextCode, map: null }
     },
   }
 }
 
 export default defineConfig({
   ...(pagesBase ? { base: pagesBase } : {}),
-  plugins: [UnoCSS(), uni(), ...(pagesBase ? [githubPagesStaticAssets(pagesBase)] : [])],
+  plugins: [UnoCSS(), uni(), ...(pagesBase ? [normalizeUniSubpathStaticAssets(pagesBase)] : [])],
 })

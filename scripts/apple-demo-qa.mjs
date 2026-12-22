@@ -5,7 +5,7 @@ import { chromium } from 'playwright-core'
 
 const BASE = process.env.QA_URL || 'http://127.0.0.1:4173/'
 const CHROME = process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'
-const OUT = path.resolve('qa-output/apple-final')
+const OUT = path.resolve(process.env.QA_OUT || 'qa-output/apple-final')
 const MAP_HOST = /(?:uri\.amap\.com|api\.map\.baidu\.com|apis\.map\.qq\.com)/
 await mkdir(OUT, { recursive: true })
 
@@ -176,7 +176,12 @@ try {
     ['/pages/account/benefits', '校园权益，清清楚楚。'],
   ]) {
     await page.goto(`${BASE}#${hash}`, { waitUntil: 'networkidle' })
-    await page.waitForTimeout(350)
+    // 远程 Pages 上同文档 hash 切换比本地慢一点：等真实页面挂载后再断言，避免固定 sleep 抖动。
+    await page.waitForFunction(
+      (text) => [...document.querySelectorAll('uni-page-body')].some((el) => el.innerText.includes(text)),
+      marker,
+      { timeout: 10000 },
+    )
     assert.ok((await page.locator('uni-page-body').innerText()).includes(marker))
     await noOverflow(page, hash)
   }
