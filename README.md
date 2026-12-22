@@ -5,6 +5,16 @@
 
 > **演示声明**：这是前端先行、本地高保真 Mock 的可运行原型，不是已上线的校园服务。门店、价格、销量、评分、优惠、取餐码均为演示数据；jAccount 成功态和「交我办微应用接入认证中」仅为界面演示与规划入口，不代表学校官方认证、授权或背书。未接入真实支付、定位、校方接口或后端数据库。
 
+## 在线预览
+
+**GitHub Pages（H5 静态演示）**：<https://nonethelessmeaningful.github.io/University_LifeHub/>
+
+直接点开即可体验；手机浏览器与桌面浏览器均可访问。GitHub Pages 托管的是 Uni-app 构建出的 H5 版本，不是微信小程序；所有数据仍是浏览器本地的演示数据，不会上传到后端。
+
+- 部署方式：GitHub Actions 工作流 [.github/workflows/deploy-pages.yml](./.github/workflows/deploy-pages.yml) 在每次推送到 `main` 后自动 `npm ci`、构建 H5 并发布 `dist/build/h5`。
+- 子路径处理：Pages 项目站点位于 `/University_LifeHub/`；`GITHUB_PAGES_BASE` 仅在 Pages 构建时注入 Vite base，同时把 uni-app H5 中固定的 `/static/**` 路径补全为项目子路径。
+- 本地验收命令见下方「快速开始」与「自动化验收」，默认地址仍为 `http://127.0.0.1:4173/`。
+
 ## 一眼看全貌
 
 | 首页 · 简洁发现 | 店铺点单 · 左类右品 | 规格配置 · 杯型/甜度/冰度 | 购物车 · 底部浮层 |
